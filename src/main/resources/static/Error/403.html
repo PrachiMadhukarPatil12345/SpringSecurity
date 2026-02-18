@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>401 Unauthorized</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f4f6f9;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .container {
+            text-align: center;
+            background: #ffffff;
+            padding: 40px 60px;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        h1 {
+            font-size: 72px;
+            margin: 0;
+            color: #f39c12;
+        }
+        h2 {
+            margin: 10px 0;
+            color: #333;
+        }
+        p {
+            color: #666;
+            font-size: 16px;
+        }
+        .hint {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #999;
+        }
+        a {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 10px 20px;
+            text-decoration: none;
+            background-color: #3498db;
+            color: white;
+            border-radius: 4px;
+        }
+        a:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>401</h1>
+    <h2>Unauthorized</h2>
+    <p>
+        Authentication is required to access this resource.<br>
+        Please log in and try again.
+    </p>
+    <p class="hint">
+        If the problem persists, contact the system administrator.
+    </p>
+    <a href="/login">Go to Login</a>
+</div>
+
+</body>
+</html>

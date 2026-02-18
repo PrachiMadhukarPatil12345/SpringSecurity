@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>404 | Lost in Space</title>
+    <meta http-equiv="refresh" content="8;url=/" />
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            height: 100vh;
+            background: radial-gradient(circle at top, #1b2735, #090a0f);
+            overflow: hidden;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Stars */
+        .stars {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            box-shadow:
+                100px 200px #fff, 300px 400px #fff, 600px 150px #fff,
+                900px 300px #fff, 1200px 500px #fff, 1500px 200px #fff;
+            animation: moveStars 60s linear infinite;
+        }
+
+        @keyframes moveStars {
+            from { transform: translateY(0); }
+            to { transform: translateY(-1000px); }
+        }
+
+        .card {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            padding: 60px 70px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 18px;
+            backdrop-filter: blur(14px);
+            box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+            max-width: 450px;
+        }
+
+        h1 {
+            font-size: 100px;
+            margin: 0;
+            font-weight: 900;
+            letter-spacing: 6px;
+            color: #ff6b6b;
+        }
+
+        h2 {
+            margin: 10px 0;
+            font-weight: 500;
+        }
+
+        p {
+            font-size: 16px;
+            opacity: 0.85;
+            line-height: 1.6;
+        }
+
+        .countdown {
+            margin-top: 10px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 32px;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #ff6b6b, #feca57);
+            color: #000;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.6);
+        }
+
+        .astronaut {
+            font-size: 48px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="stars"></div>
+
+<div class="card">
+    <div class="astronaut">🧑‍🚀</div>
+    <h1>404</h1>
+    <h2>Lost in Space</h2>
+    <p>
+        The page you’re looking for drifted into the void.<br>
+        Don’t worry — we’ll take you home.
+    </p>
+    <div class="countdown">
+        Redirecting to home in 8 seconds…
+    </div>
+    <a href="/">Return Home</a>
+</div>
+
+</body>
+</html>
